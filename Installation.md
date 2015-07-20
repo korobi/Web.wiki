@@ -5,7 +5,7 @@ Web Installation
 - A webserver (i.e. nginx or apache)
  - SSL configuration
 - PHP 5.6+
- - php-mongo extension
+ - qphp-mongoq extension
  - `date.timezone` setting must be set
 - MongoDB
 - Composer
