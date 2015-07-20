@@ -49,7 +49,7 @@ openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout korobi.key -out koro
 ### Installing Symfony
 
 - In the root directory of your git-clone, run `composer install`.
-  -  Refer to [symfony params.yml](#symfony-params-yml) for example when prompted for input.
+  -  Refer to [symfony params.yml](#symfony-paramsyml) for example when prompted for input.
 - Run `php app/console assetic:dump`
 
 ## Done.
