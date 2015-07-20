@@ -15,7 +15,7 @@ Web Installation
  - UglifyJS
 
 Linux is a plus  
-Hosts file pointing `localhost` to `korobi.dev` is recommended.
+Hosts file pointing `korobi.dev` at `localhost`  is recommended.
 
 ## Installation
 
