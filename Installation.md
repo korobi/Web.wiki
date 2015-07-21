@@ -9,7 +9,7 @@ Web Installation
  - `date.timezone` setting must be set
 - MongoDB
 - Composer
-- Ruby
+- Ruby (or libsass)
  - SASS
 - node.js
  - UglifyJS
