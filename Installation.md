@@ -63,7 +63,7 @@ Try visiting [https://korobi.dev](https://korobi.dev) or [https://localhost](htt
 ### Symfony params.yml
 
 - Windows
-```
+```yaml
 # This file is auto-generated during the composer install
 parameters:
     database_host: 127.0.0.1
@@ -94,7 +94,7 @@ parameters:
 ```
 
 - Linux
-```
+```yaml
 # This file is auto-generated during the composer install
 parameters:
     database_host: 127.0.0.1
@@ -127,7 +127,7 @@ parameters:
 ### Example config Webserver
 
 - apache
-```
+```apache
 <VirtualHost *:443>
     SSLEngine on
     SSLCertificateFile /path/to/korobi.crt
@@ -148,4 +148,5 @@ parameters:
 </VirtualHost>
 ```
 
-- nginx
+- nginx  
+[see here](https://github.com/korobi/Internal/blob/master/nginx/sites-available/dev.korobi.io)
