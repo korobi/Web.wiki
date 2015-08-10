@@ -10,6 +10,7 @@ Vagrant will ensure you work on the same software as the production and test ser
 * You need to have [Vagrant](https://www.vagrantup.com/) installed.
 * A stable and fast internet connection is a plus.
 * It \*is\* virtualization, decent hardware is recommended.
+* Hosts file pointing `korobi.dev` at `localhost` is recommended.
 
 ## Installation
 
