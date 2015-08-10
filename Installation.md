@@ -1,6 +1,8 @@
 Web Installation
 ================
 
+Note: You can skip this section by making use of [wiki: Vagrant](https://github.com/korobi/Web/wiki/Vagrant) 
+
 ## Requirements
 - A webserver (i.e. nginx or apache)
  - SSL configuration
