@@ -1,6 +1,8 @@
 Web with Vagrant
 ================
 
+**WARNING** - Provisioning Korobi uses a relatively moderate amount of internet data (~100-500MB of download from updates, 1 GB for downloading the Operating System). If you are on a capped connection, you may wish to wait with provisioning.
+
 Korobi's Web interface is relatively taxing to set up, so the Korobi team offers a prepared Vagrant set up to let this work be done for you.
 
 Vagrant will ensure you work on the same software as the production and test servers do, and come will all sorts of nifty tools.
