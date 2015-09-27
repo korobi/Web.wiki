@@ -10,6 +10,7 @@ Vagrant will ensure you work on the same software as the production and test ser
 ## Requirements
 
 * You need to have [Vagrant](https://www.vagrantup.com/) version 1.5.0 or higher installed.
+* You'll want ansible installed. `sudo pip install ansible` should work.
 * A stable and fast internet connection is a plus.
 * It \*is\* virtualization, decent hardware is recommended. You need about 5GB free space.
 * Hosts file pointing `korobi.dev` at `localhost` is required for nginx. It hard-redirects to https://korobi.dev/. Otherwise also really recommended.
